@@ -1,1 +1,2 @@
-Welcome to the ios-classifier wiki!
+![1](https://user-images.githubusercontent.com/54926767/82728576-24381b00-9d2c-11ea-8b46-df32a6b1f5a5.jpg)
+![2](https://user-images.githubusercontent.com/54926767/82728580-27cba200-9d2c-11ea-9955-302ce5813f15.jpg)
